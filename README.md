@@ -1,6 +1,6 @@
 # Week 2: Data Cleaning and Preparation
 
-**Machine Learning Internship **
+# Machine Learning Internship 
 
 ## Project Overview
 This project focuses on cleaning and preparing the Titanic dataset for Machine Learning using Python and Google Colab.
